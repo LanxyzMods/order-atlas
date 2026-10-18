@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lanxyz - Akses Aplikasi Premium | Cepat & Otomatis</title>
+    <meta name="description" content="Beli akses aplikasi premium Lanxyz secara instan dan otomatis. Proses hitungan detik, harga terjangkau, layanan 24/7, dan pembayaran mudah melalui QRIS.">
+    <meta name="keywords" content="lanxyz, lanxyz premium, akses aplikasi premium, langganan lanxyz, order lanxyz otomatis, beli akses premium murah, aplikasi premium instan">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Lanxyz">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Lanxyz - Akses Aplikasi Premium Instan">
+    <meta property="og:description" content="Akses premium aplikasi Lanxyz dalam hitungan detik. Layanan otomatis 24 jam dan terpercaya.">
+    <meta property="og:site_name" content="Lanxyz Premium">
+    <!-- Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tailwind config for custom colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0ea5e9',
+                        secondary: '#0284c7',
+                    },
+                    boxShadow: {
+                        '3d-sm': '3px 3px 0 rgba(15, 23, 42, 0.9)',
+                        '3d': '5px 5px 0 rgba(15, 23, 42, 0.9)',
+                        '3d-lg': '7px 7px 0 rgba(15, 23, 42, 0.9)',
+                        '3d-sky': '5px 5px 0 rgba(14, 165, 233, 0.9)',
+                        '3d-amber': '5px 5px 0 rgba(245, 158, 11, 0.9)',
+                        '3d-emerald': '5px 5px 0 rgba(16, 185, 129, 0.9)',
+                        '3d-blue': '5px 5px 0 rgba(59, 130, 246, 0.9)',
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'blob': 'blob 7s infinite',
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                        'fade-in-down': 'fadeInDown 0.8s ease-out forwards',
+                        'scale-in': 'scaleIn 0.6s ease-out forwards',
+                        'float': 'float 6s ease-in-out infinite',
+                        'shine': 'shine 4s linear infinite',
+                        'wobble': 'wobble 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        },
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        fadeInDown: {
+                            '0%': { opacity: '0', transform: 'translateY(-30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        scaleIn: {
+                            '0%': { opacity: '0', transform: 'scale(0.9)' },
+                            '100%': { opacity: '1', transform: 'scale(1)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-15px)' },
+                        },
+                        shine: {
+                            'to': { 'background-position': '200% center' },
+                        },
+                        wobble: {
+                            '0%, 100%': { transform: 'rotate(-2deg)' },
+                            '50%': { transform: 'rotate(2deg)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Phosphor Icons for modern vector icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #eef4fb;
+            color: #0f172a;
+        }
+        
+        /* Grid pattern 3D khas */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: 
+                radial-gradient(circle, rgba(14, 165, 233, 0.15) 1px, transparent 1px);
+            background-size: 36px 36px;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .glass-panel {
+            background: linear-gradient(145deg, #ffffff 0%, #f1f5f9 100%);
+            border: 2.5px solid #0f172a;
+            box-shadow: 6px 6px 0 rgba(15, 23, 42, 0.9), 0 20px 40px rgba(15, 23, 42, 0.08);
+            position: relative;
+        }
+
+        .glass-panel-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-panel-hover:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 rgba(14, 165, 233, 0.9), 0 25px 50px rgba(14, 165, 233, 0.15);
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #0284c7, #0ea5e9, #38bdf8, #0ea5e9, #0284c7);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shine 4s linear infinite;
+        }
+
+        @keyframes shine {
+            to {
+                background-position: 200% center;
+            }
+        }
+
+        .loader {
+            border: 3px solid rgba(14, 165, 233, 0.2);
+            border-left-color: #0ea5e9;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+        .delay-400 { animation-delay: 400ms; }
+        .delay-500 { animation-delay: 500ms; }
+        
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #e2e8f0;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #0f172a;
+            border-radius: 4px;
+            border: 2px solid #e2e8f0;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0ea5e9;
+        }
+
+        .role-badge {
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            padding: 3px 10px;
+            border-radius: 9999px;
+            display: inline-block;
+            border: 2px solid #0f172a;
+            box-shadow: 2px 2px 0 #0f172a;
+        }
+        .role-badge-member { background: #e2e8f0; color: #334155; }
+        .role-badge-reseller { background: #fef3c7; color: #b45309; }
+        .role-badge-partner { background: #dbeafe; color: #1d4ed8; }
+
+        /* Tombol 3D universal */
+        .btn-3d {
+            border: 2.5px solid #0f172a;
+            box-shadow: 5px 5px 0 #0f172a;
+            transition: all 0.15s ease;
+        }
+        .btn-3d:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 7px 7px 0 #0f172a;
+        }
+        .btn-3d:active {
+            transform: translate(3px, 3px);
+            box-shadow: 2px 2px 0 #0f172a;
+        }
+
+        /* Kartu 3D umum */
+        .card-3d {
+            border: 2.5px solid #0f172a;
+            box-shadow: 6px 6px 0 #0f172a;
+            background: white;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-3d:hover {
+            transform: translate(-3px, -3px);
+            box-shadow: 9px 9px 0 #0f172a;
+        }
+
+        /* Header 3D */
+        .header-3d {
+            background: rgba(238, 244, 251, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 2.5px solid #0f172a;
+            box-shadow: 0 4px 0 rgba(15, 23, 42, 0.08);
+        }
+
+        /* Modal 3D */
+        .modal-3d {
+            background: linear-gradient(145deg, #ffffff 0%, #f1f5f9 100%);
+            border: 3px solid #0f172a;
+            box-shadow: 10px 10px 0 rgba(15, 23, 42, 0.9), 0 30px 80px rgba(15, 23, 42, 0.25);
+        }
+
+        /* Icon 3D circle */
+        .icon-3d {
+            border: 2.5px solid #0f172a;
+            box-shadow: 3px 3px 0 #0f172a;
+        }
+
+        /* Price tag 3D */
+        .price-3d {
+            text-shadow: 2px 2px 0 rgba(15, 23, 42, 0.08);
+        }
+
+        /* Input 3D */
+        .input-3d {
+            border: 2.5px solid #0f172a;
+            box-shadow: inset 3px 3px 0 rgba(15, 23, 42, 0.06), 3px 3px 0 rgba(15, 23, 42, 0.1);
+            background: #f8fafc;
+        }
+        .input-3d:focus {
+            border-color: #0ea5e9;
+            box-shadow: inset 3px 3px 0 rgba(14, 165, 233, 0.08), 4px 4px 0 rgba(14, 165, 233, 0.4);
+            outline: none;
+        }
+
+        /* QR frame 3D */
+        .qr-frame-3d {
+            border: 3px solid #0f172a;
+            box-shadow: 6px 6px 0 #0f172a;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center relative overflow-x-hidden selection:bg-sky-500/30 selection:text-sky-900">
+    <!-- Background decorations -->
+    <div class="fixed top-[-10%] left-[-10%] w-[50vw] h-[50vw] max-w-[500px] max-h-[500px] bg-sky-300/40 rounded-full blur-[100px] md:blur-[120px] opacity-60 pointer-events-none animate-blob mix-blend-multiply"></div>
+    <div class="fixed bottom-[-10%] right-[-10%] w-[50vw] h-[50vw] max-w-[500px] max-h-[500px] bg-blue-200/50 rounded-full blur-[100px] md:blur-[120px] opacity-60 pointer-events-none animate-blob delay-200 mix-blend-multiply"></div>
+    <div class="fixed top-[40%] left-[60%] w-[30vw] h-[30vw] max-w-[300px] max-h-[300px] bg-cyan-200/40 rounded-full blur-[100px] md:blur-[120px] opacity-50 pointer-events-none animate-blob delay-400 mix-blend-multiply"></div>
+
+    <!-- Header -->
+    <header class="header-3d sticky top-0 z-50 w-full animate-fade-in-down transition-all duration-300">
+        <nav class="w-full max-w-6xl mx-auto px-6 py-4 sm:py-5 flex justify-between items-center relative">
+            <div class="flex items-center gap-2 group cursor-pointer">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-sky-400 blur-md opacity-0 group-hover:opacity-40 transition duration-500"></div>
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-sky-400 to-sky-600 flex items-center justify-center relative z-10 icon-3d group-hover:rotate-12 transition transform duration-300">
+                        <i class="ph-fill ph-lightning text-2xl text-white animate-pulse-slow"></i>
+                    </div>
+                </div>
+                <span class="text-2xl font-extrabold tracking-tight text-slate-800 group-hover:text-sky-600 transition">Lanxyz<span class="text-sky-500">.</span></span>
+            </div>
+            
+            <button id="mobileMenuBtn" class="md:hidden w-11 h-11 rounded-xl bg-white flex items-center justify-center text-slate-600 hover:text-sky-600 transition focus:outline-none icon-3d">
+                <i class="ph ph-list text-2xl"></i>
+            </button>
+
+            <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+                <a href="#" class="hover:text-sky-600 hover:-translate-y-0.5 transition transform">Beranda</a>
+                <a href="#pricing" class="hover:text-sky-600 hover:-translate-y-0.5 transition transform">Harga</a>
+                <a href="#features" class="hover:text-sky-600 hover:-translate-y-0.5 transition transform">Fitur</a>
+                <a href="#download-app" class="flex items-center gap-1.5 hover:text-sky-600 hover:-translate-y-0.5 transition transform">
+                    <i class="ph-fill ph-android-logo text-emerald-500 text-lg"></i> App
+                </a>
+                <a href="#pricing" class="bg-sky-500 text-white font-bold px-5 py-2.5 rounded-full btn-3d">Mulai Sekarang</a>
+            </div>
+        </nav>
+        
+        <div id="mobileMenu" class="absolute top-full left-4 right-4 sm:left-6 sm:right-6 mt-2 bg-white z-[60] hidden flex-col items-center gap-6 p-8 rounded-[2rem] modal-3d text-lg font-bold opacity-0 transition-all duration-300 origin-top transform scale-95">
+            <a href="#" class="mobile-link text-slate-700 hover:text-sky-600 transition transform hover:scale-105">Beranda</a>
+            <a href="#pricing" class="mobile-link text-slate-700 hover:text-sky-600 transition transform hover:scale-105">Harga</a>
+            <a href="#features" class="mobile-link text-slate-700 hover:text-sky-600 transition transform hover:scale-105">Fitur</a>
+            <a href="#download-app" class="mobile-link text-slate-700 hover:text-sky-600 transition transform hover:scale-105 flex items-center gap-2">
+                <i class="ph-fill ph-android-logo text-emerald-500"></i> App
+            </a>
+            <a href="#pricing" class="mobile-link w-full text-center bg-sky-500 text-white py-3.5 rounded-xl btn-3d mt-2">Mulai Sekarang</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="w-full max-w-6xl mx-auto px-6 pt-12 pb-24 flex-1 flex flex-col items-center z-10 relative">
+        <!-- Hero Section -->
+        <div class="text-center max-w-4xl mb-24 mt-8 md:mt-16 relative">
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80%] h-[80%] bg-sky-400/20 blur-[80px] rounded-full pointer-events-none -z-10"></div>
+            
+            <div class="opacity-0 animate-fade-in-up delay-100 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border-2.5 border-slate-900 text-sky-600 text-sm font-bold mb-8 hover:bg-sky-50 transition cursor-default shadow-[3px_3px_0_#0f172a]">
+                <i class="ph-fill ph-sparkle animate-pulse text-sky-500"></i> Pengiriman Otomatis Instan
+            </div>
+            
+            <h1 class="opacity-0 animate-fade-in-up delay-200 text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black mb-8 leading-[1.1] tracking-tight text-slate-900" style="text-shadow: 3px 3px 0 rgba(15,23,42,0.08);">
+                Buka Akses Premium <br class="hidden sm:block"/>
+                <span class="gradient-text">Dalam Hitungan Detik.</span>
+            </h1>
+            
+            <p class="opacity-0 animate-fade-in-up delay-300 text-lg sm:text-xl text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+                Dapatkan akses otomatis dan instan ke Lanxyz. Pilih paket Anda, bayar dengan QRIS, dan akun Anda akan langsung siap digunakan. <strong class="text-slate-800 font-bold">Tanpa perlu menunggu.</strong>
+            </p>
+            
+            <div class="opacity-0 animate-fade-in-up delay-400 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#pricing" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-sky-500 text-white font-bold btn-3d flex items-center justify-center gap-2 group">
+                    Lihat Harga <i class="ph-bold ph-arrow-down group-hover:translate-y-1 transition"></i>
+                </a>
+                <a href="#features" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-white text-slate-700 font-bold btn-3d flex items-center justify-center gap-2 group">
+                    Jelajahi Fitur <i class="ph-bold ph-arrow-right group-hover:translate-x-1 transition"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- App Download Section -->
+        <div id="download-app" class="w-full grid grid-cols-1 lg:grid-cols-12 gap-6 md:gap-8 mb-20 lg:mb-32 opacity-0 animate-fade-in-up delay-400">
+            <div class="lg:col-span-7 glass-panel rounded-[2rem] sm:rounded-[2.5rem] p-6 sm:p-10 lg:p-12 relative overflow-hidden flex flex-col group transition-all duration-500">
+                <div class="absolute top-0 right-0 w-[300px] sm:w-[400px] h-[300px] sm:h-[400px] bg-gradient-to-br from-sky-200/40 to-blue-300/20 rounded-full blur-[60px] sm:blur-[80px] -translate-y-1/2 translate-x-1/3 pointer-events-none transition-transform duration-1000 group-hover:scale-110"></div>
+                <div class="absolute bottom-0 left-0 w-48 sm:w-64 h-48 sm:h-64 bg-sky-100/50 rounded-full blur-[50px] sm:blur-[60px] translate-y-1/3 -translate-x-1/3 pointer-events-none"></div>
+                
+                <div class="mb-auto relative z-10">
+                    <div class="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-2xl bg-sky-50 border-2 border-sky-300 text-sky-700 text-[10px] sm:text-xs font-black tracking-widest uppercase mb-6 sm:mb-8 shadow-[3px_3px_0_#0ea5e9]">
+                        <span class="relative flex h-2 sm:h-2.5 w-2 sm:w-2.5">
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-sky-400 opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-2 sm:h-2.5 w-2 sm:w-2.5 bg-sky-500"></span>
+                        </span>
+                        Official Release
+                    </div>
+                    
+                    <h2 class="text-3xl sm:text-5xl lg:text-6xl font-black text-slate-900 mb-4 sm:mb-6 tracking-tight leading-[1.15]" style="text-shadow: 2px 2px 0 rgba(15,23,42,0.06);">
+                        Unduh Aplikasi <br class="hidden sm:block"/>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-500 to-blue-600">Lanxyz Terbaru</span>
+                    </h2>
+                    
+                    <p class="text-slate-600 mb-8 sm:mb-10 max-w-lg leading-relaxed text-sm sm:text-lg font-medium">
+                        Dapatkan pengalaman premium yang optimal. Unduh langsung file APK rilis terbaru dari repositori GitHub resmi kami. Ringan, super cepat, dan 100% aman.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row items-center gap-3 sm:gap-4">
+                        <a href="https://app.atlas-by-erlan.com" class="w-full sm:w-auto px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl sm:rounded-2xl bg-sky-500 text-white font-extrabold btn-3d flex items-center justify-center gap-2 sm:gap-3 group/btn">
+                            <i class="ph-bold ph-download-simple text-xl sm:text-2xl group-hover/btn:-translate-y-1 transition-transform duration-300"></i>
+                            <span class="text-base sm:text-lg">Download APK</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="mt-8 sm:mt-12 pt-6 sm:pt-8 border-t-2 border-dashed border-slate-300 flex flex-wrap items-center gap-2 sm:gap-3 relative z-10">
+                    <div class="flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-lg sm:rounded-xl bg-emerald-50 border-2 border-emerald-400 text-emerald-700 text-xs sm:text-sm font-black shadow-[3px_3px_0_#10b981]">
+                        <i class="ph-fill ph-shield-check text-base sm:text-lg text-emerald-500"></i> 100% Aman
+                    </div>
+                    <div class="flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-lg sm:rounded-xl bg-slate-50 border-2 border-slate-300 text-slate-600 text-xs sm:text-sm font-black shadow-[3px_3px_0_#64748b]">
+                        <i class="ph-bold ph-certificate text-base sm:text-lg text-slate-400"></i> Signed Release
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col gap-6 md:gap-8">
+                <div class="glass-panel rounded-[2rem] sm:rounded-[2.5rem] p-6 sm:p-8 lg:p-10 flex-1 relative overflow-hidden group transition-all duration-500 card-3d">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-emerald-100/40 rounded-full blur-[30px] sm:blur-[40px] -translate-y-1/2 translate-x-1/2 pointer-events-none transition-transform duration-700 group-hover:scale-150"></div>
+                    
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 mb-6 sm:mb-8 flex items-center gap-3 sm:gap-4 relative z-10">
+                        <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-gradient-to-br from-emerald-400 to-emerald-600 border-2.5 border-slate-900 flex items-center justify-center shadow-[3px_3px_0_#0f172a]">
+                            <i class="ph-fill ph-android-logo text-white text-xl sm:text-2xl group-hover:animate-bounce"></i>
+                        </div>
+                        Panduan Instalasi
+                    </h3>
+                    
+                    <ol class="space-y-5 sm:space-y-6 relative before:absolute before:inset-y-0 before:left-[11px] sm:before:left-[15px] before:w-0.5 before:bg-slate-300 z-10">
+                        <li class="relative pl-8 sm:pl-10">
+                            <span class="absolute left-0 top-0 sm:top-0.5 w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-emerald-400 border-2.5 border-slate-900 flex items-center justify-center text-[10px] sm:text-xs font-black text-white shadow-[2px_2px_0_#0f172a]">1</span>
+                            <p class="text-sm sm:text-base font-medium text-slate-600 leading-snug">Buka Settings → <strong class="text-slate-900">Install unknown apps</strong>.</p>
+                        </li>
+                        <li class="relative pl-8 sm:pl-10">
+                            <span class="absolute left-0 top-0 sm:top-0.5 w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-white border-2.5 border-slate-900 flex items-center justify-center text-[10px] sm:text-xs font-black text-slate-700 shadow-[2px_2px_0_#0f172a]">2</span>
+                            <p class="text-sm sm:text-base font-medium text-slate-600 leading-snug">Buka file APK dari folder <strong class="text-slate-900">Downloads</strong>.</p>
+                        </li>
+                        <li class="relative pl-8 sm:pl-10">
+                            <span class="absolute left-0 top-0 sm:top-0.5 w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-white border-2.5 border-slate-900 flex items-center justify-center text-[10px] sm:text-xs font-black text-slate-700 shadow-[2px_2px_0_#0f172a]">3</span>
+                            <p class="text-sm sm:text-base font-medium text-slate-600 leading-snug">Login dan izinkan notifikasi dari aplikasi.</p>
+                        </li>
+                        <li class="relative pl-8 sm:pl-10">
+                            <span class="absolute left-0 top-0 sm:top-0.5 w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-white border-2.5 border-slate-900 flex items-center justify-center text-[10px] sm:text-xs font-black text-slate-700 shadow-[2px_2px_0_#0f172a]">4</span>
+                            <p class="text-sm sm:text-base font-medium text-slate-600 leading-snug">Ubah baterai menjadi <strong class="text-slate-900">Unrestricted</strong> agar optimal.</p>
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="glass-panel rounded-[2rem] sm:rounded-[2.5rem] p-6 sm:p-8 lg:p-10 card-3d">
+                    <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 mb-2 sm:mb-3 flex items-center gap-2 sm:gap-3">
+                        <i class="ph-bold ph-code text-sky-500 text-xl sm:text-2xl"></i> Repositori Terbuka
+                    </h3>
+                    <p class="text-slate-500 text-sm sm:text-base font-medium mb-5 sm:mb-6">
+                        Lihat changelog pembaruan & pantau rilis file APK langsung melalui repositori GitHub.
+                    </p>
+                    
+                    <a href="https://app.lanxyz.my.id" target="_blank" class="w-full flex items-center justify-between p-4 sm:p-5 rounded-xl sm:rounded-2xl bg-sky-50 border-2.5 border-slate-900 transition-all duration-300 group active:scale-[0.98] shadow-[3px_3px_0_#0f172a] hover:shadow-[5px_5px_0_#0ea5e9] hover:-translate-y-0.5">
+                        <div class="flex items-center gap-3 sm:gap-4 overflow-hidden">
+                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-white flex items-center justify-center text-sky-600 border-2 border-slate-900 shrink-0 shadow-[2px_2px_0_#0f172a]">
+                                <i class="ph-fill ph-github-logo text-lg sm:text-xl"></i>
+                            </div>
+                            <span class="text-sm sm:text-base font-bold text-slate-800 truncate group-hover:text-sky-600 transition-colors">yaitata01-ux/syam-apk-release</span>
+                        </div>
+                        <i class="ph-bold ph-arrow-up-right text-sky-400 group-hover:text-sky-600 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-300 shrink-0 ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <div id="features" class="w-full grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 mb-24 opacity-0 animate-fade-in-up delay-500">
+            <div class="card-3d rounded-2xl p-6 text-center group">
+                <div class="w-14 h-14 mx-auto bg-gradient-to-br from-sky-400 to-sky-600 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition border-2.5 border-slate-900 shadow-[3px_3px_0_#0f172a]">
+                    <i class="ph-fill ph-rocket-launch text-2xl text-white"></i>
+                </div>
+                <h3 class="text-3xl font-extrabold text-slate-800 mb-1 price-3d">1dtk</h3>
+                <p class="text-xs text-slate-500 uppercase tracking-wider font-bold">Waktu Pengiriman</p>
+            </div>
+            <div class="card-3d rounded-2xl p-6 text-center group">
+                <div class="w-14 h-14 mx-auto bg-gradient-to-br from-blue-400 to-blue-600 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition border-2.5 border-slate-900 shadow-[3px_3px_0_#0f172a]">
+                    <i class="ph-fill ph-shield-check text-2xl text-white"></i>
+                </div>
+                <h3 class="text-3xl font-extrabold text-slate-800 mb-1 price-3d">100%</h3>
+                <p class="text-xs text-slate-500 uppercase tracking-wider font-bold">Aman & Terpercaya</p>
+            </div>
+            <div class="card-3d rounded-2xl p-6 text-center group">
+                <div class="w-14 h-14 mx-auto bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition border-2.5 border-slate-900 shadow-[3px_3px_0_#0f172a]">
+                    <i class="ph-fill ph-clock text-2xl text-white"></i>
+                </div>
+                <h3 class="text-3xl font-extrabold text-slate-800 mb-1 price-3d">24/7</h3>
+                <p class="text-xs text-slate-500 uppercase tracking-wider font-bold">Layanan Otomatis</p>
+            </div>
+            <div class="card-3d rounded-2xl p-6 text-center group">
+                <div class="w-14 h-14 mx-auto bg-gradient-to-br from-indigo-400 to-indigo-600 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition border-2.5 border-slate-900 shadow-[3px_3px_0_#0f172a]">
+                    <i class="ph-fill ph-users text-2xl text-white"></i>
+                </div>
+                <h3 class="text-3xl font-extrabold text-slate-800 mb-1 price-3d">5rb+</h3>
+                <p class="text-xs text-slate-500 uppercase tracking-wider font-bold">Pengguna Aktif</p>
+            </div>
+        </div>
+
+        <!-- Pricing Cards - NEW PACKAGES -->
+        <div class="text-center mb-12 opacity-0 animate-fade-in-up delay-400">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4" style="text-shadow: 2px 2px 0 rgba(15,23,42,0.06);">Pilih Akses Anda</h2>
+            <p class="text-slate-600">Pilih paket yang sesuai dengan kebutuhan Anda. Upgrade atau ubah kapan saja.</p>
+        </div>
+
+        <div id="pricing" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full max-w-6xl mb-12">
+            
+            <!-- Package 1: Member 1 Bulan (ID: 1) -->
+            <div class="opacity-0 animate-scale-in delay-200 card-3d rounded-3xl p-6 flex flex-col group">
+                <div class="flex items-center gap-2 mb-3">
+                    <span class="role-badge role-badge-member">MEMBER</span>
+                    <span class="text-xs font-bold text-slate-400">1 Bulan</span>
+                </div>
+                <div class="flex items-end gap-1 mb-4">
+                    <span class="text-3xl font-black text-slate-800 price-3d">Rp 25rb</span>
+                    <span class="text-slate-500 mb-1 text-sm font-semibold">/ 30 Hari</span>
+                </div>
+                <ul class="space-y-3 mb-6 flex-1 text-slate-600 text-sm font-medium">
+                    <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-sky-500 text-base"></i> <span>Fitur Premium Lengkap</span></li>
+                    <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-sky-500 text-base"></i> <span>Pengiriman Otomatis</span></li>
+                    <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-sky-500 text-base"></i> <span>Akses Penuh 1 Bulan</span></li>
+                </ul>
+                <button onclick="openModal(1, 'Member 1 Bulan', '25.000')" class="w-full py-3 rounded-xl bg-white border-2.5 border-slate-900 text-slate-800 font-bold shadow-[4px_4px_0_#0f172a] hover:bg-sky-50 hover:text-sky-600 hover:shadow-[6px_6px_0_#0ea5e9] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0_#0f172a] transition-all flex justify-center items-center gap-2 text-sm group/btn">
+                    Pesan <i class="ph-bold ph-arrow-right group-hover/btn:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- Package 2: Member Permanen (ID: 2) -->
+            <div class="opacity-0 animate-scale-in delay-300 card-3d rounded-3xl p-6 flex flex-col group">
+                <div class="flex items-center gap-2 mb-3">
+                    <span class="role-badge role-badge-member">MEMBER</span>
+                    <span class="text-xs font-black text-emerald-500">⚡ PERMANEN</span>
+                </div>
+                <div class="flex items-end gap-1 mb-4">
+                    <span class="text-3xl font-black text-slate-800 price-3d">Rp 40rb</span>
+                    <span class="text-slate-500 mb-1 text-sm font-semibold">/ Permanen</span>
+                </div>
+                <ul class="space-y-3 mb-6 flex-1 text-slate-600 text-sm font-medium">
+                    <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-emerald-500 text-base"></i> <span>Fitur Premium Lengkap</span></li>
+                    <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-emerald-500 text-base"></i> <span>Pengiriman Otomatis</span></li>
+                    <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-emerald-500 text-base"></i> <span>Akses Seumur Hidup</span></li>
+                </ul>
+                <button onclick="openModal(2, 'Member Permanen', '40.000')" class="w-full py-3 rounded-xl bg-white border-2.5 border-slate-900 text-slate-800 font-bold shadow-[4px_4px_0_#0f172a] hover:bg-emerald-50 hover:text-emerald-600 hover:shadow-[6px_6px_0_#10b981] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0_#0f172a] transition-all flex justify-center items-center gap-2 text-sm group/btn">
+                    Pesan <i class="ph-bold ph-arrow-right group-hover/btn:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- Package 3: Reseller Permanen (ID: 3) - POPULAR -->
+            <div class="opacity-0 animate-scale-in delay-400 card-3d rounded-3xl p-6 flex flex-col relative !border-amber-500 !shadow-[6px_6px_0_#f59e0b] hover:!shadow-[9px_9px_0_#f59e0b] md:-mt-4 md:mb-4 group">
+                <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-gradient-to-r from-amber-500 to-orange-500 px-4 py-1.5 rounded-full text-[10px] font-black tracking-widest uppercase text-white border-2.5 border-slate-900 shadow-[3px_3px_0_#0f172a] animate-pulse-slow whitespace-nowrap">
+                    ⭐ Paling Populer
+                </div>
+                <div class="flex items-center gap-2 mb-3 mt-2">
+                    <span class="role-badge role-badge-reseller">RESELLER</span>
+                    <span class="text-xs font-black text-amber-500">⚡ PERMANEN</span>
+                </div>
+                <div class="flex items-end gap-1 mb-4">
+                    <span class="text-3xl font-black text-slate-800 price-3d">Rp 55rb</span>
+                    <span class="text-slate-500 mb-1 text-sm font-semibold">/ Permanen</span>
+                </div>
+                <ul class="space-y-3 mb-6 flex-1 text-slate-600 text-sm font-medium">
+                    <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-amber-500 text-base"></i> <span>Fitur Premium + Reseller</span></li>
+                    <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-amber-500 text-base"></i> <span>Bisa Buat Akun Member</span></li>
+                    <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-amber-500 text-base"></i> <span>Akses Seumur Hidup</span></li>
+                </ul>
+                <button onclick="openModal(3, 'Reseller Permanen', '55.000')" class="w-full py-3 rounded-xl bg-amber-500 text-white font-bold border-2.5 border-slate-900 shadow-[4px_4px_0_#0f172a] hover:bg-amber-400 hover:shadow-[6px_6px_0_#0f172a] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0_#0f172a] transition-all flex justify-center items-center gap-2 text-sm group/btn">
+                    Pesan <i class="ph-bold ph-arrow-right group-hover/btn:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- Package 4: Partner Permanen (ID: 4) -->
+            <div class="opacity-0 animate-scale-in delay-500 card-3d rounded-3xl p-6 flex flex-col group">
+                <div class="flex items-center gap-2 mb-3">
+                    <span class="role-badge role-badge-partner">PARTNER</span>
+                    <span class="text-xs font-black text-blue-500">⚡ PERMANEN</span>
+                </div>
+                <div class="flex items-end gap-1 mb-4">
+                    <span class="text-3xl font-black text-slate-800 price-3d">Rp 80rb</span>
+                    <span class="text-slate-500 mb-1 text-sm font-semibold">/ Permanen</span>
+                </div>
+                <ul class="space-y-3 mb-6 flex-1 text-slate-600 text-sm font-medium">
+                    <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-blue-500 text-base"></i> <span>Fitur Premium + Partner</span></li>
+                    <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-blue-500 text-base"></i> <span>Bisa Buat Akun Member & Reseller</span></li>
+                    <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-blue-500 text-base"></i> <span>Akses Seumur Hidup</span></li>
+                    <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-blue-500 text-base"></i> <span>Dukungan VIP Prioritas</span></li>
+                </ul>
+                <button onclick="openModal(4, 'Partner Permanen', '80.000')" class="w-full py-3 rounded-xl bg-white border-2.5 border-slate-900 text-slate-800 font-bold shadow-[4px_4px_0_#0f172a] hover:bg-blue-50 hover:text-blue-600 hover:shadow-[6px_6px_0_#3b82f6] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0_#0f172a] transition-all flex justify-center items-center gap-2 text-sm group/btn">
+                    Pesan <i class="ph-bold ph-arrow-right group-hover/btn:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="w-full text-center py-8 text-slate-500 text-sm z-10 border-t-2.5 border-slate-900 mt-auto relative overflow-hidden bg-white/60 backdrop-blur-md">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[80%] h-1 bg-gradient-to-r from-transparent via-sky-400 to-transparent"></div>
+        <div class="flex items-center justify-center gap-4 mb-4 mt-4">
+            <a href="https://t.me/ErlanMods" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="w-11 h-11 rounded-full bg-white border-2.5 border-slate-900 shadow-[3px_3px_0_#0f172a] flex items-center justify-center hover:bg-sky-50 hover:text-sky-500 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_#0ea5e9] transition-all"><i class="ph-fill ph-telegram-logo text-lg"></i></a>
+        </div>
+        <p class="font-bold text-slate-600">&copy; 2026 Aplikasi Lanxyz. Hak Cipta Dilindungi.</p>
+        <p class="mt-1">Dibuat dengan <i class="ph-fill ph-heart text-rose-500 mx-1 animate-pulse"></i> untuk kecepatan.</p>
+    </footer>
+
+    <!-- Order Modal Overlay -->
+    <div id="orderModal" class="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        
+        <!-- Order Form State -->
+        <div id="modalFormState" class="modal-3d rounded-3xl w-full max-w-md p-8 relative overflow-hidden transition-all">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-sky-200/50 blur-[40px] rounded-full pointer-events-none"></div>
+            <button onclick="closeModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white border-2.5 border-slate-900 shadow-[2px_2px_0_#0f172a] flex items-center justify-center text-slate-700 hover:text-sky-600 hover:rotate-90 hover:-translate-y-0.5 transition-all duration-300">
+                <i class="ph ph-x text-xl"></i>
+            </button>
+            
+            <h2 class="text-3xl font-black text-slate-800 mb-2">Buat Akun</h2>
+            <p class="text-sm text-slate-500 mb-8 font-medium">Paket: <span id="selectedPlanName" class="text-sky-700 font-bold px-2 py-1 bg-sky-50 rounded-md border-2 border-sky-300 shadow-[2px_2px_0_#0ea5e9]"></span> <span class="mx-1">•</span> Rp <span id="selectedPlanPrice" class="font-bold text-slate-700"></span></p>
+            
+            <form id="orderForm" onsubmit="submitOrder(event)">
+                <input type="hidden" id="planPackageId" value="">
+                
+                <div class="space-y-5 mb-8 relative z-10">
+                    <div>
+                        <label class="block text-xs font-black text-slate-600 mb-2 uppercase tracking-wide">Username</label>
+                        <div class="relative group">
+                            <i class="ph-fill ph-user absolute left-4 top-1/2 -translate-y-1/2 text-slate-500 group-focus-within:text-sky-500 transition-colors z-10"></i>
+                            <input type="text" id="username" required autocomplete="off" placeholder="Masukkan username" class="input-3d w-full rounded-2xl py-3.5 pl-12 pr-4 text-slate-800 font-medium placeholder-slate-400 transition-all">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-black text-slate-600 mb-2 uppercase tracking-wide">Password</label>
+                        <div class="relative group">
+                            <i class="ph-fill ph-lock-key absolute left-4 top-1/2 -translate-y-1/2 text-slate-500 group-focus-within:text-sky-500 transition-colors z-10"></i>
+                            <input type="password" id="password" required placeholder="Masukkan password" class="input-3d w-full rounded-2xl py-3.5 pl-12 pr-4 text-slate-800 font-medium placeholder-slate-400 transition-all">
+                        </div>
+                    </div>
+                </div>
+
+                <div id="errorMsg" class="hidden bg-rose-50 border-2.5 border-rose-500 text-rose-600 text-sm font-medium p-4 rounded-xl mb-6 flex items-start gap-3 shadow-[3px_3px_0_#f43f5e]">
+                    <i class="ph-fill ph-warning-circle text-lg mt-0.5"></i>
+                    <span id="errorText"></span>
+                </div>
+
+                <button type="submit" id="submitBtn" class="w-full py-4 rounded-2xl bg-sky-500 text-white font-bold btn-3d flex items-center justify-center gap-2 group relative z-10">
+                    <span>Lanjutkan ke Pembayaran</span>
+                    <i class="ph-bold ph-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </form>
+        </div>
+
+        <!-- Payment State (QRIS) -->
+        <div id="modalPaymentState" class="modal-3d rounded-3xl w-full max-w-[90vw] sm:max-w-sm p-6 sm:p-8 relative hidden flex-col items-center text-center mx-auto">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-amber-100/50 blur-[40px] rounded-full pointer-events-none"></div>
+            
+            <h2 class="text-2xl sm:text-3xl font-black text-slate-800 mb-2">Pindai untuk Membayar</h2>
+            <p class="text-slate-500 mb-6 flex flex-col gap-1">
+                <span class="text-xs sm:text-sm font-black uppercase tracking-wider">Total Pembayaran</span>
+                <span id="qrisTotal" class="font-black text-3xl sm:text-4xl bg-clip-text text-transparent bg-gradient-to-r from-sky-500 to-blue-600">Rp 0</span>
+            </p>
+            
+            <div class="qr-frame-3d bg-white p-2 sm:p-3 rounded-2xl mb-6 w-full max-w-[200px] sm:max-w-[240px] aspect-square flex items-center justify-center relative overflow-hidden group mx-auto">
+                <img id="qrisImg" src="" alt="QRIS" class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105">
+                
+                <div id="qrisLoader" class="absolute inset-0 bg-white/90 flex flex-col items-center justify-center hidden gap-3 backdrop-blur-sm z-10">
+                    <div class="loader !border-l-sky-500 !border-sky-100"></div>
+                    <span class="text-xs text-sky-600 font-bold">Membuat QR...</span>
+                </div>
+                
+                <div class="absolute top-0 left-0 w-4 h-4 border-t-4 border-l-4 border-sky-500 m-2 rounded-tl"></div>
+                <div class="absolute top-0 right-0 w-4 h-4 border-t-4 border-r-4 border-sky-500 m-2 rounded-tr"></div>
+                <div class="absolute bottom-0 left-0 w-4 h-4 border-b-4 border-l-4 border-sky-500 m-2 rounded-bl"></div>
+                <div class="absolute bottom-0 right-0 w-4 h-4 border-b-4 border-r-4 border-sky-500 m-2 rounded-br"></div>
+            </div>
+
+            <div class="flex items-center gap-3 text-sm text-amber-700 bg-amber-50 px-4 py-3 rounded-xl mb-6 w-full justify-center border-2.5 border-amber-400 font-black shadow-[3px_3px_0_#f59e0b] animate-pulse">
+                <div class="loader !w-4 !h-4 !border-2 !border-amber-200 !border-l-amber-500"></div>
+                Menunggu pembayaran...
+            </div>
+            
+            <a id="paymentLink" href="#" target="_blank" class="w-full py-3 sm:py-4 rounded-xl bg-white border-2.5 border-slate-900 text-sm font-bold text-slate-800 shadow-[4px_4px_0_#0f172a] hover:bg-sky-50 hover:text-sky-600 hover:shadow-[6px_6px_0_#0ea5e9] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0_#0f172a] transition-all mb-3 flex items-center justify-center gap-2 group">
+                <i class="ph-bold ph-link text-lg"></i> Bayar via Tautan Browser
+            </a>
+            <button onclick="cancelPayment()" class="w-full py-3 text-sm text-slate-500 hover:text-rose-500 font-bold transition">Batalkan Pesanan</button>
+        </div>
+
+        <!-- Success State -->
+        <div id="modalSuccessState" class="modal-3d rounded-3xl w-full max-w-sm p-8 relative hidden flex-col items-center text-center mx-auto">
+            <div class="absolute inset-0 bg-emerald-50/50 blur-[60px] rounded-full pointer-events-none"></div>
+            
+            <div class="w-20 h-20 rounded-full bg-gradient-to-br from-emerald-400 to-emerald-600 border-2.5 border-slate-900 flex items-center justify-center mb-6 shadow-[5px_5px_0_#0f172a] animate-[scaleIn_0.5s_ease-out_forwards] relative z-10">
+                <i class="ph-bold ph-check text-4xl text-white"></i>
+            </div>
+            
+            <h2 class="text-3xl font-black mb-3 text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 to-teal-400 relative z-10">Pembayaran Berhasil!</h2>
+            <p class="text-sm text-slate-600 mb-8 leading-relaxed font-medium relative z-10">Transaksi Anda berhasil dan akun Anda siap digunakan.</p>
+            
+            <div class="w-full bg-slate-50 border-2.5 border-slate-900 rounded-2xl p-5 text-left mb-8 shadow-[4px_4px_0_#0f172a] relative z-10">
+                <div class="flex justify-between items-center border-b-2 border-dashed border-slate-300 pb-3 mb-3">
+                    <span class="text-xs font-black text-slate-400 uppercase tracking-wider">Username</span>
+                    <span id="resUser" class="font-black text-slate-800 tracking-wide"></span>
+                </div>
+                <div class="flex justify-between items-center border-b-2 border-dashed border-slate-300 pb-3 mb-3">
+                    <span class="text-xs font-black text-slate-400 uppercase tracking-wider">Password</span>
+                    <div class="flex items-center gap-2">
+                        <span id="resPass" class="font-black text-slate-800 tracking-wide"></span>
+                        <button onclick="copyToClipboard('resPass')" class="text-slate-500 hover:text-sky-500 transition bg-white p-1.5 rounded-md border-2 border-slate-900 shadow-[2px_2px_0_#0f172a] active:translate-x-0.5 active:translate-y-0.5 active:shadow-none" title="Salin Password"><i class="ph-bold ph-copy"></i></button>
+                    </div>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-xs font-black text-slate-400 uppercase tracking-wider">Kedaluwarsa</span>
+                    <span id="resExpired" class="font-bold text-sky-600"></span>
+                </div>
+            </div>
+
+            <button onclick="closeModalAndReload()" class="w-full py-4 rounded-2xl bg-emerald-500 text-white font-bold btn-3d relative z-10">
+                Mulai Gunakan Lanxyz
+            </button>
+        </div>
+    </div>
+
+    <!-- Script for mobile menu -->
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            const btnIcon = mobileMenuBtn.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.remove('hidden');
+                mobileMenu.classList.add('flex');
+                setTimeout(() => {
+                    mobileMenu.classList.remove('opacity-0', 'scale-95');
+                    mobileMenu.classList.add('opacity-100', 'scale-100');
+                }, 10);
+                btnIcon.classList.remove('ph-list');
+                btnIcon.classList.add('ph-x');
+            } else {
+                mobileMenu.classList.remove('opacity-100', 'scale-100');
+                mobileMenu.classList.add('opacity-0', 'scale-95');
+                setTimeout(() => {
+                    mobileMenu.classList.remove('flex');
+                    mobileMenu.classList.add('hidden');
+                }, 300);
+                btnIcon.classList.remove('ph-x');
+                btnIcon.classList.add('ph-list');
+            }
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMenu);
+        
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+
+        function copyToClipboard(elementId) {
+            const text = document.getElementById(elementId).innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                const btn = event.currentTarget;
+                const icon = btn.querySelector('i');
+                icon.className = 'ph-bold ph-check text-emerald-500';
+                setTimeout(() => {
+                    icon.className = 'ph-bold ph-copy';
+                }, 2000);
+            });
+        }
+    </script>
+    <script src="/app.js"></script>
+</body>
+</html>
