@@ -236,18 +236,6 @@
             text-shadow: 2px 2px 0 rgba(15, 23, 42, 0.08);
         }
 
-        /* Input 3D */
-        .input-3d {
-            border: 2.5px solid #0f172a;
-            box-shadow: inset 3px 3px 0 rgba(15, 23, 42, 0.06), 3px 3px 0 rgba(15, 23, 42, 0.1);
-            background: #f8fafc;
-        }
-        .input-3d:focus {
-            border-color: #0ea5e9;
-            box-shadow: inset 3px 3px 0 rgba(14, 165, 233, 0.08), 4px 4px 0 rgba(14, 165, 233, 0.4);
-            outline: none;
-        }
-
         /* QR frame 3D */
         .qr-frame-3d {
             border: 3px solid #0f172a;
@@ -316,7 +304,7 @@
             </h1>
             
             <p class="opacity-0 animate-fade-in-up delay-300 text-lg sm:text-xl text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed">
-                Dapatkan akses otomatis dan instan ke Lanxyz. Pilih paket Anda, bayar dengan QRIS, dan akun Anda akan langsung siap digunakan. <strong class="text-slate-800 font-bold">Tanpa perlu menunggu.</strong>
+                Dapatkan akses otomatis dan instan ke Lanxyz. Pilih paket Anda, order melalui bot Telegram, dan akun Anda akan langsung siap digunakan. <strong class="text-slate-800 font-bold">Tanpa perlu menunggu.</strong>
             </p>
             
             <div class="opacity-0 animate-fade-in-up delay-400 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -455,7 +443,7 @@
             </div>
         </div>
 
-        <!-- Pricing Cards - NEW PACKAGES -->
+        <!-- Pricing Cards -->
         <div class="text-center mb-12 opacity-0 animate-fade-in-up delay-400">
             <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4" style="text-shadow: 2px 2px 0 rgba(15,23,42,0.06);">Pilih Akses Anda</h2>
             <p class="text-slate-600">Pilih paket yang sesuai dengan kebutuhan Anda. Upgrade atau ubah kapan saja.</p>
@@ -478,7 +466,7 @@
                     <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-sky-500 text-base"></i> <span>Pengiriman Otomatis</span></li>
                     <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-sky-500 text-base"></i> <span>Akses Penuh 1 Bulan</span></li>
                 </ul>
-                <button onclick="openModal(1, 'Member 1 Bulan', '25.000')" class="w-full py-3 rounded-xl bg-white border-2.5 border-slate-900 text-slate-800 font-bold shadow-[4px_4px_0_#0f172a] hover:bg-sky-50 hover:text-sky-600 hover:shadow-[6px_6px_0_#0ea5e9] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0_#0f172a] transition-all flex justify-center items-center gap-2 text-sm group/btn">
+                <button onclick="openOrderModal(1, 'Member 1 Bulan', '25.000')" class="w-full py-3 rounded-xl bg-white border-2.5 border-slate-900 text-slate-800 font-bold shadow-[4px_4px_0_#0f172a] hover:bg-sky-50 hover:text-sky-600 hover:shadow-[6px_6px_0_#0ea5e9] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0_#0f172a] transition-all flex justify-center items-center gap-2 text-sm group/btn">
                     Pesan <i class="ph-bold ph-arrow-right group-hover/btn:translate-x-1 transition-transform"></i>
                 </button>
             </div>
@@ -498,7 +486,7 @@
                     <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-emerald-500 text-base"></i> <span>Pengiriman Otomatis</span></li>
                     <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-emerald-500 text-base"></i> <span>Akses Seumur Hidup</span></li>
                 </ul>
-                <button onclick="openModal(2, 'Member Permanen', '40.000')" class="w-full py-3 rounded-xl bg-white border-2.5 border-slate-900 text-slate-800 font-bold shadow-[4px_4px_0_#0f172a] hover:bg-emerald-50 hover:text-emerald-600 hover:shadow-[6px_6px_0_#10b981] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0_#0f172a] transition-all flex justify-center items-center gap-2 text-sm group/btn">
+                <button onclick="openOrderModal(2, 'Member Permanen', '40.000')" class="w-full py-3 rounded-xl bg-white border-2.5 border-slate-900 text-slate-800 font-bold shadow-[4px_4px_0_#0f172a] hover:bg-emerald-50 hover:text-emerald-600 hover:shadow-[6px_6px_0_#10b981] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0_#0f172a] transition-all flex justify-center items-center gap-2 text-sm group/btn">
                     Pesan <i class="ph-bold ph-arrow-right group-hover/btn:translate-x-1 transition-transform"></i>
                 </button>
             </div>
@@ -521,7 +509,7 @@
                     <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-amber-500 text-base"></i> <span>Bisa Buat Akun Member</span></li>
                     <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-amber-500 text-base"></i> <span>Akses Seumur Hidup</span></li>
                 </ul>
-                <button onclick="openModal(3, 'Reseller Permanen', '55.000')" class="w-full py-3 rounded-xl bg-amber-500 text-white font-bold border-2.5 border-slate-900 shadow-[4px_4px_0_#0f172a] hover:bg-amber-400 hover:shadow-[6px_6px_0_#0f172a] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0_#0f172a] transition-all flex justify-center items-center gap-2 text-sm group/btn">
+                <button onclick="openOrderModal(3, 'Reseller Permanen', '55.000')" class="w-full py-3 rounded-xl bg-amber-500 text-white font-bold border-2.5 border-slate-900 shadow-[4px_4px_0_#0f172a] hover:bg-amber-400 hover:shadow-[6px_6px_0_#0f172a] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0_#0f172a] transition-all flex justify-center items-center gap-2 text-sm group/btn">
                     Pesan <i class="ph-bold ph-arrow-right group-hover/btn:translate-x-1 transition-transform"></i>
                 </button>
             </div>
@@ -542,7 +530,7 @@
                     <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-blue-500 text-base"></i> <span>Akses Seumur Hidup</span></li>
                     <li class="flex items-start gap-2"><i class="ph-bold ph-check-circle text-blue-500 text-base"></i> <span>Dukungan VIP Prioritas</span></li>
                 </ul>
-                <button onclick="openModal(4, 'Partner Permanen', '80.000')" class="w-full py-3 rounded-xl bg-white border-2.5 border-slate-900 text-slate-800 font-bold shadow-[4px_4px_0_#0f172a] hover:bg-blue-50 hover:text-blue-600 hover:shadow-[6px_6px_0_#3b82f6] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0_#0f172a] transition-all flex justify-center items-center gap-2 text-sm group/btn">
+                <button onclick="openOrderModal(4, 'Partner Permanen', '80.000')" class="w-full py-3 rounded-xl bg-white border-2.5 border-slate-900 text-slate-800 font-bold shadow-[4px_4px_0_#0f172a] hover:bg-blue-50 hover:text-blue-600 hover:shadow-[6px_6px_0_#3b82f6] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0_#0f172a] transition-all flex justify-center items-center gap-2 text-sm group/btn">
                     Pesan <i class="ph-bold ph-arrow-right group-hover/btn:translate-x-1 transition-transform"></i>
                 </button>
             </div>
@@ -558,118 +546,48 @@
         <p class="mt-1">Dibuat dengan <i class="ph-fill ph-heart text-rose-500 mx-1 animate-pulse"></i> untuk kecepatan.</p>
     </footer>
 
-    <!-- Order Modal Overlay -->
+    <!-- Order Modal Overlay (Metode Kontak) -->
     <div id="orderModal" class="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-        
-        <!-- Order Form State -->
-        <div id="modalFormState" class="modal-3d rounded-3xl w-full max-w-md p-8 relative overflow-hidden transition-all">
+        <div id="modalFormState" class="modal-3d rounded-3xl w-full max-w-md p-8 relative overflow-hidden">
             <div class="absolute top-0 right-0 w-32 h-32 bg-sky-200/50 blur-[40px] rounded-full pointer-events-none"></div>
-            <button onclick="closeModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white border-2.5 border-slate-900 shadow-[2px_2px_0_#0f172a] flex items-center justify-center text-slate-700 hover:text-sky-600 hover:rotate-90 hover:-translate-y-0.5 transition-all duration-300">
+            
+            <button onclick="closeOrderModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white border-2.5 border-slate-900 shadow-[2px_2px_0_#0f172a] flex items-center justify-center text-slate-700 hover:text-sky-600 hover:rotate-90 hover:-translate-y-0.5 transition-all duration-300 z-20">
                 <i class="ph ph-x text-xl"></i>
             </button>
             
-            <h2 class="text-3xl font-black text-slate-800 mb-2">Buat Akun</h2>
-            <p class="text-sm text-slate-500 mb-8 font-medium">Paket: <span id="selectedPlanName" class="text-sky-700 font-bold px-2 py-1 bg-sky-50 rounded-md border-2 border-sky-300 shadow-[2px_2px_0_#0ea5e9]"></span> <span class="mx-1">•</span> Rp <span id="selectedPlanPrice" class="font-bold text-slate-700"></span></p>
-            
-            <form id="orderForm" onsubmit="submitOrder(event)">
-                <input type="hidden" id="planPackageId" value="">
-                
-                <div class="space-y-5 mb-8 relative z-10">
-                    <div>
-                        <label class="block text-xs font-black text-slate-600 mb-2 uppercase tracking-wide">Username</label>
-                        <div class="relative group">
-                            <i class="ph-fill ph-user absolute left-4 top-1/2 -translate-y-1/2 text-slate-500 group-focus-within:text-sky-500 transition-colors z-10"></i>
-                            <input type="text" id="username" required autocomplete="off" placeholder="Masukkan username" class="input-3d w-full rounded-2xl py-3.5 pl-12 pr-4 text-slate-800 font-medium placeholder-slate-400 transition-all">
-                        </div>
-                    </div>
-                    <div>
-                        <label class="block text-xs font-black text-slate-600 mb-2 uppercase tracking-wide">Password</label>
-                        <div class="relative group">
-                            <i class="ph-fill ph-lock-key absolute left-4 top-1/2 -translate-y-1/2 text-slate-500 group-focus-within:text-sky-500 transition-colors z-10"></i>
-                            <input type="password" id="password" required placeholder="Masukkan password" class="input-3d w-full rounded-2xl py-3.5 pl-12 pr-4 text-slate-800 font-medium placeholder-slate-400 transition-all">
-                        </div>
-                    </div>
-                </div>
-
-                <div id="errorMsg" class="hidden bg-rose-50 border-2.5 border-rose-500 text-rose-600 text-sm font-medium p-4 rounded-xl mb-6 flex items-start gap-3 shadow-[3px_3px_0_#f43f5e]">
-                    <i class="ph-fill ph-warning-circle text-lg mt-0.5"></i>
-                    <span id="errorText"></span>
-                </div>
-
-                <button type="submit" id="submitBtn" class="w-full py-4 rounded-2xl bg-sky-500 text-white font-bold btn-3d flex items-center justify-center gap-2 group relative z-10">
-                    <span>Lanjutkan ke Pembayaran</span>
-                    <i class="ph-bold ph-arrow-right group-hover:translate-x-1 transition-transform"></i>
-                </button>
-            </form>
-        </div>
-
-        <!-- Payment State (QRIS) -->
-        <div id="modalPaymentState" class="modal-3d rounded-3xl w-full max-w-[90vw] sm:max-w-sm p-6 sm:p-8 relative hidden flex-col items-center text-center mx-auto">
-            <div class="absolute top-0 right-0 w-32 h-32 bg-amber-100/50 blur-[40px] rounded-full pointer-events-none"></div>
-            
-            <h2 class="text-2xl sm:text-3xl font-black text-slate-800 mb-2">Pindai untuk Membayar</h2>
-            <p class="text-slate-500 mb-6 flex flex-col gap-1">
-                <span class="text-xs sm:text-sm font-black uppercase tracking-wider">Total Pembayaran</span>
-                <span id="qrisTotal" class="font-black text-3xl sm:text-4xl bg-clip-text text-transparent bg-gradient-to-r from-sky-500 to-blue-600">Rp 0</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-slate-800 mb-2 relative z-10">Pilih Metode Kontak</h2>
+            <p class="text-sm text-slate-500 mb-8 font-medium relative z-10">
+                Paket: <span id="selectedPlanName" class="text-sky-700 font-bold px-2 py-1 bg-sky-50 rounded-md border-2 border-sky-300 shadow-[2px_2px_0_#0ea5e9]"></span>
+                <span class="mx-1">•</span>
+                Rp <span id="selectedPlanPrice" class="font-bold text-slate-700"></span>
             </p>
             
-            <div class="qr-frame-3d bg-white p-2 sm:p-3 rounded-2xl mb-6 w-full max-w-[200px] sm:max-w-[240px] aspect-square flex items-center justify-center relative overflow-hidden group mx-auto">
-                <img id="qrisImg" src="" alt="QRIS" class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105">
-                
-                <div id="qrisLoader" class="absolute inset-0 bg-white/90 flex flex-col items-center justify-center hidden gap-3 backdrop-blur-sm z-10">
-                    <div class="loader !border-l-sky-500 !border-sky-100"></div>
-                    <span class="text-xs text-sky-600 font-bold">Membuat QR...</span>
-                </div>
-                
-                <div class="absolute top-0 left-0 w-4 h-4 border-t-4 border-l-4 border-sky-500 m-2 rounded-tl"></div>
-                <div class="absolute top-0 right-0 w-4 h-4 border-t-4 border-r-4 border-sky-500 m-2 rounded-tr"></div>
-                <div class="absolute bottom-0 left-0 w-4 h-4 border-b-4 border-l-4 border-sky-500 m-2 rounded-bl"></div>
-                <div class="absolute bottom-0 right-0 w-4 h-4 border-b-4 border-r-4 border-sky-500 m-2 rounded-br"></div>
-            </div>
-
-            <div class="flex items-center gap-3 text-sm text-amber-700 bg-amber-50 px-4 py-3 rounded-xl mb-6 w-full justify-center border-2.5 border-amber-400 font-black shadow-[3px_3px_0_#f59e0b] animate-pulse">
-                <div class="loader !w-4 !h-4 !border-2 !border-amber-200 !border-l-amber-500"></div>
-                Menunggu pembayaran...
-            </div>
+            <p class="text-xs font-black text-slate-500 mb-3 uppercase tracking-widest relative z-10">Metode Pemesanan Tersedia</p>
             
-            <a id="paymentLink" href="#" target="_blank" class="w-full py-3 sm:py-4 rounded-xl bg-white border-2.5 border-slate-900 text-sm font-bold text-slate-800 shadow-[4px_4px_0_#0f172a] hover:bg-sky-50 hover:text-sky-600 hover:shadow-[6px_6px_0_#0ea5e9] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0_#0f172a] transition-all mb-3 flex items-center justify-center gap-2 group">
-                <i class="ph-bold ph-link text-lg"></i> Bayar via Tautan Browser
-            </a>
-            <button onclick="cancelPayment()" class="w-full py-3 text-sm text-slate-500 hover:text-rose-500 font-bold transition">Batalkan Pesanan</button>
-        </div>
-
-        <!-- Success State -->
-        <div id="modalSuccessState" class="modal-3d rounded-3xl w-full max-w-sm p-8 relative hidden flex-col items-center text-center mx-auto">
-            <div class="absolute inset-0 bg-emerald-50/50 blur-[60px] rounded-full pointer-events-none"></div>
-            
-            <div class="w-20 h-20 rounded-full bg-gradient-to-br from-emerald-400 to-emerald-600 border-2.5 border-slate-900 flex items-center justify-center mb-6 shadow-[5px_5px_0_#0f172a] animate-[scaleIn_0.5s_ease-out_forwards] relative z-10">
-                <i class="ph-bold ph-check text-4xl text-white"></i>
-            </div>
-            
-            <h2 class="text-3xl font-black mb-3 text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 to-teal-400 relative z-10">Pembayaran Berhasil!</h2>
-            <p class="text-sm text-slate-600 mb-8 leading-relaxed font-medium relative z-10">Transaksi Anda berhasil dan akun Anda siap digunakan.</p>
-            
-            <div class="w-full bg-slate-50 border-2.5 border-slate-900 rounded-2xl p-5 text-left mb-8 shadow-[4px_4px_0_#0f172a] relative z-10">
-                <div class="flex justify-between items-center border-b-2 border-dashed border-slate-300 pb-3 mb-3">
-                    <span class="text-xs font-black text-slate-400 uppercase tracking-wider">Username</span>
-                    <span id="resUser" class="font-black text-slate-800 tracking-wide"></span>
-                </div>
-                <div class="flex justify-between items-center border-b-2 border-dashed border-slate-300 pb-3 mb-3">
-                    <span class="text-xs font-black text-slate-400 uppercase tracking-wider">Password</span>
-                    <div class="flex items-center gap-2">
-                        <span id="resPass" class="font-black text-slate-800 tracking-wide"></span>
-                        <button onclick="copyToClipboard('resPass')" class="text-slate-500 hover:text-sky-500 transition bg-white p-1.5 rounded-md border-2 border-slate-900 shadow-[2px_2px_0_#0f172a] active:translate-x-0.5 active:translate-y-0.5 active:shadow-none" title="Salin Password"><i class="ph-bold ph-copy"></i></button>
+            <!-- Satu-satunya metode: Telegram Bot -->
+            <a href="https://t.me/@orderatlasbot" target="_blank" rel="noopener noreferrer" class="block w-full p-5 rounded-2xl bg-white border-2.5 border-slate-900 shadow-[5px_5px_0_#0f172a] hover:bg-sky-50 hover:shadow-[7px_7px_0_#0ea5e9] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[2px_2px_0_#0f172a] transition-all group relative z-10">
+                <div class="flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-sky-400 to-blue-600 border-2.5 border-slate-900 shadow-[3px_3px_0_#0f172a] flex items-center justify-center shrink-0 group-hover:rotate-6 transition-transform">
+                        <i class="ph-fill ph-telegram-logo text-3xl text-white"></i>
                     </div>
+                    <div class="flex-1 text-left">
+                        <div class="font-black text-slate-800 text-base">Telegram Bot</div>
+                        <div class="text-xs text-slate-500 font-medium mt-0.5">Order otomatis 24/7 • Instan</div>
+                    </div>
+                    <i class="ph-bold ph-arrow-up-right text-2xl text-sky-500 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"></i>
                 </div>
-                <div class="flex justify-between items-center">
-                    <span class="text-xs font-black text-slate-400 uppercase tracking-wider">Kedaluwarsa</span>
-                    <span id="resExpired" class="font-bold text-sky-600"></span>
-                </div>
+            </a>
+            
+            <div class="mt-6 p-4 rounded-xl bg-amber-50 border-2 border-amber-300 flex items-start gap-3 relative z-10">
+                <i class="ph-fill ph-info text-amber-500 text-lg mt-0.5 shrink-0"></i>
+                <p class="text-xs text-amber-700 font-medium leading-relaxed">
+                    Klik tombol di atas untuk membuka bot Telegram. Pesanan & pembayaran akan diproses sepenuhnya melalui bot.
+                </p>
             </div>
-
-            <button onclick="closeModalAndReload()" class="w-full py-4 rounded-2xl bg-emerald-500 text-white font-bold btn-3d relative z-10">
-                Mulai Gunakan Lanxyz
-            </button>
+            
+            <p class="text-center text-xs text-slate-400 font-medium mt-6 relative z-10">
+                <i class="ph-bold ph-lock-key mr-1"></i> Transaksi aman & terenkripsi
+            </p>
         </div>
     </div>
 
@@ -721,5 +639,32 @@
         }
     </script>
     <script src="/app.js"></script>
+    <script>
+        // === Custom: Flow pemesanan via Telegram Bot ===
+        function openOrderModal(packageId, planName, price) {
+            document.getElementById('selectedPlanName').textContent = planName;
+            document.getElementById('selectedPlanPrice').textContent = price;
+            const modal = document.getElementById('orderModal');
+            modal.classList.remove('hidden');
+        }
+
+        function closeOrderModal() {
+            document.getElementById('orderModal').classList.add('hidden');
+        }
+
+        // Tutup modal saat klik area gelap di luar modal
+        document.getElementById('orderModal').addEventListener('click', function (e) {
+            if (e.target === this) {
+                closeOrderModal();
+            }
+        });
+
+        // Tutup modal dengan tombol Escape
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') {
+                closeOrderModal();
+            }
+        });
+    </script>
 </body>
 </html>
